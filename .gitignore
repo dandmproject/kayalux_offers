@@ -1,0 +1,4 @@
+# Photo textures of the office: kept out of the public repo, shipped only in the ZIPs
+ofis-proekt/3d/tex-*.jpg
+hosting/ofis/*/tex-*.jpg
+aromi/pechatnitsa/_*.png
