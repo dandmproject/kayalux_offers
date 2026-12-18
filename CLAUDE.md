@@ -37,7 +37,7 @@
   - Пътищата вътре са от облака – коригирай ги.
 - **Отворени въпроси:** №8 Cheirosa 71 или 62? Изписване „Francis Kurkdjian“?
 
-## 2. Dreame X60 Master – следене на цена ≤1000 € – `tools/dreame-x60/`
+## 2. Dreame X60 Master – следене на цена ≤1100 € – `tools/dreame-x60/`
 - Локален вариант чрез Windows Task Scheduler и `claude -p`: `install-task.bat`, `run.ps1`, `PROMPT.md`, `README.md`.
 - Облачната планирана задача (trig_017y65LTBXT8WTJEE3oAmRhk) още е включена. Изключва се, след като собственикът потвърди, че локалната работи.
 
